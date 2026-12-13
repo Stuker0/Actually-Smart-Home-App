@@ -84,3 +84,17 @@ For trying changes next to an installed copy, start the build with
 ## Credits
 
 City list: [GeoNames](https://www.geonames.org/) (CC BY 4.0).
+
+## License
+
+© 2026 Stuker0. This project is licensed under
+[Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/);
+the full text is in [LICENSE](LICENSE).
+
+You are free — and encouraged — to use, fork, modify and share it, as long as you:
+
+- **give credit**: link back to https://github.com/Stuker0/Actually-Smart-Home-App and say if you made changes;
+- **don't use it commercially** (no selling it or products built on it, and no paid services based on it).
+
+The bundled city list (`app/src/main/assets/cities.tsv`) comes from GeoNames under its own
+CC BY 4.0 licence.
