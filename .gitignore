@@ -1,0 +1,22 @@
+# Build output and IDE state
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+.DS_Store
+
+# Machine-specific paths (Android SDK, packaging JDK)
+local.properties
+
+# Signing keys
+*.jks
+*.keystore
+*.p12
+
+# Never commit device keys or cloud credentials: tinytuya / app exports
+devices.json
+tinytuya.json
+tuya-raw.json
+snapshot.json
+*.env
