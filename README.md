@@ -87,14 +87,16 @@ City list: [GeoNames](https://www.geonames.org/) (CC BY 4.0).
 
 ## License
 
-© 2026 Stuker0. This project is licensed under
-[Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/);
+© 2026 Stuker0. Licensed under the
+[PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0);
 the full text is in [LICENSE](LICENSE).
 
-You are free — and encouraged — to use, fork, modify and share it, as long as you:
+You are free — and encouraged — to use, fork, modify and share it for any noncommercial
+purpose (personal use, hobby projects, study, research, charities, schools…), as long as:
 
-- **give credit**: link back to https://github.com/Stuker0/Actually-Smart-Home-App and say if you made changes;
-- **don't use it commercially** (no selling it or products built on it, and no paid services based on it).
+- **you keep the credit**: anyone who gets a copy from you must also get the licence terms and the
+  `Required Notice` line at the top of [LICENSE](LICENSE), which credits this project;
+- **it isn't used commercially**: no selling it or products built on it, and no paid services based on it.
 
 The bundled city list (`app/src/main/assets/cities.tsv`) comes from GeoNames under its own
 CC BY 4.0 licence.
